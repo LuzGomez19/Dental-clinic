@@ -1,0 +1,71 @@
+<form [formGroup]="appoinmentForm">
+    <div class="formClass">
+        <div>
+            <label for="fullName">Name</label>
+            <mat-form-field class="fullNameContent" appearance="outline">
+                <input matInput id="fullName" formControlName="fullName" type="text" placeholder="Full name">
+                <mat-error class="errorNameText" *ngIf="this.appoinmentForm.controls.fullName.hasError('required')">Full name is required</mat-error>
+            </mat-form-field>
+        </div>
+        <div class="phoneNumerContent">
+            <label for="phoneNumber" class="phoneLabel">Phone</label>
+            <div class="phoneContain">
+                <mat-form-field class="areaCodeBox" appearance="outline">
+                    <select matNativeControl formControlName="areaCode">
+                        <option *ngFor="let areaCode of areaCodeValue" [value]="areaCode">+{{ areaCode }}</option>
+                    </select>
+                </mat-form-field>
+                <mat-form-field class="phoneNumberBox" appearance="outline">
+                    <input matInput id="phoneNumber" formControlName="phoneNumber" OnlyNumbers type="tel" placeholder="+01 (555) 000-0000">
+                    <mat-error class="errorPhoneText" *ngIf="this.appoinmentForm.controls.phoneNumber.hasError('required')">Phone number is required</mat-error>
+                    <mat-error class="errorPhoneText" *ngIf="this.appoinmentForm.controls.phoneNumber.hasError('minlength')">Phone has an incorrect format</mat-error>
+                    <mat-error class="errorPhoneText" *ngIf="this.appoinmentForm.controls.phoneNumber.hasError('maxlength')">Phone has an incorrect format</mat-error>
+                </mat-form-field>
+            </div>
+        </div>
+        <div class="dateContent">
+            <label for="dateAppoinment">Date</label>
+            <div>
+                <mat-form-field class="dateBox" appearance="outline">
+                    <input matInput id="dateAppoinment" formControlName="date" [matDatepicker]="picker" placeholder="DD/MM/YYYY">
+                    <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+                    <mat-datepicker #picker></mat-datepicker>
+                    <mat-error class="errorDateText" *ngIf="this.appoinmentForm.controls.date.hasError('required')">Date is required</mat-error>
+                </mat-form-field>
+            </div>
+        </div>
+        <div class="doctorNameContent">
+            <label for="doctorName">Doctor</label>
+            <div>
+                <mat-form-field class="doctorNameBox" appearance="outline">
+                    <select id="doctorName" formControlName="doctor"  matNativeControl>
+                        <option *ngFor="let name of nameDoctors" [value]="name">{{ name }}</option>
+                    </select>
+                    <mat-error class="errorDoctorNameText" *ngIf="this.appoinmentForm.controls.doctor.hasError('required')">Doctor name is required</mat-error>
+                </mat-form-field>
+            </div>
+        </div>
+    </div>
+    <div class="messageContent">
+        <label for="messageAppoinment">Message</label>
+        <div>
+            <mat-form-field class="messageBox w-full" appearance="outline">
+                <textarea matInput id="messageAppoinment" formControlName="message" placeholder="Include a message..."></textarea>
+                <mat-error class="text-right text-sm" *ngIf="this.appoinmentForm.controls.message.hasError('required')">Message is required</mat-error>
+            </mat-form-field>
+        </div>
+    </div>
+    <div class="checkboxPolicy">
+        <p>
+            <mat-checkbox formControlName="agreePolicy" color="primary">You agree to our friendly privacy policy.</mat-checkbox>
+        </p>
+    </div>
+    <div class="buttonContent">
+        <button class="buttonClass" [disabled]="this.appoinmentForm.invalid" (click)="SendForm()">
+            <span>Make An Appoinment</span>
+        </button>
+    </div>
+</form>
+  
+  
+  

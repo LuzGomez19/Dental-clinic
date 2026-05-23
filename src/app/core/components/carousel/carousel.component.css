@@ -1,0 +1,43 @@
+.carouselClass {
+    @apply relative w-full flex justify-center items-center overflow-hidden mx-auto;
+
+    .prevOptionButton {
+        @apply bg-[#18181B]/[0.05] px-4 py-8 lg:mr-10;
+    }
+
+    .carouselContain {
+        @apply w-4/5 overflow-hidden;
+
+        .carouselBox {
+            @apply flex transition-transform duration-500 ease-in-out;
+
+            .carouselCard {
+                @apply flex-shrink-0 w-[260px] mx-2 bg-bgColor grid justify-items-center text-center text-2xl;
+
+                img {
+                    @apply rounded-full grayscale p-6 h-auto;
+                }
+
+                .cardName {
+                    @apply text-[#18181B] text-base;
+                }
+
+                .cardSpecialty {
+                    @apply text-base text-textColor p-4;
+                }
+
+                .cardUniversity {
+                    @apply text-base text-textColor;
+                }
+
+                .buttonCard {
+                    @apply bg-[#F8FAFC] border border-primaryColor py-2 px-10 mt-6 rounded text-primaryColor text-base hover:text-white hover:bg-primaryColor ease-in-out transition-all duration-200;
+                }
+            }
+        }
+    }
+
+    .nextOptionButton {
+        @apply bg-[#18181B]/[0.05] px-4 py-8 lg:ml-10;
+    }
+}

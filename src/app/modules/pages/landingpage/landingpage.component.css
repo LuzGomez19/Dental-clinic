@@ -1,0 +1,147 @@
+.firstContain {
+    @apply flex-auto p-10;
+
+    .principalContent {
+        @apply grid lg:grid-cols-2 place-content-center gap-2;
+
+        .textContainer {
+            @apply w-full content-center lg:p-10;
+
+            .principalText {
+                @apply lg:text-6xl font-bold hidden lg:block;
+
+                .highlightedText {
+                    @apply text-secondaryColor;
+                }
+            }
+
+            .principalResponsiveText {
+                @apply text-2xl text-center font-bold lg:hidden;
+
+                .highlightedResponsiveText {
+                    @apply text-secondaryColor;
+                }
+            }
+
+            .ilustrationContainer {
+                @apply w-full lg:hidden;
+            }
+
+            .subText {
+                @apply text-textColor pt-8 text-xl;
+
+                .breakText {
+                    @apply hidden lg:block;
+                }
+            }
+
+            .buttonContainer {
+                @apply grid grid-cols-2 pt-8 lg:pt-16 xl:mr-52 lg:gap-14 gap-4;
+
+                .primaryButton {
+                    @apply bg-primaryColor py-2 lg:px-0 px-6 rounded text-white sm:text-base text-xs;
+                }
+
+                .secondaryButton {
+                    @apply bg-white border border-[#52525B] py-2 lg:px-0 px-6 text-[#52525B] sm:text-base text-xs rounded;
+                }
+            }
+        }
+
+        .ilustrationResponsiveContainer {
+            @apply w-full content-center hidden lg:block;
+        }
+    }
+}
+
+.stepsForServiceClass {
+    @apply bg-primaryColor p-16;
+
+    .stepsContainer {
+        @apply grid lg:grid-cols-2 gap-2;
+
+        .leftTextContainer {
+            @apply w-full content-center;
+
+            .titleSteps {
+                @apply lg:text-5xl ml-6 text-white hidden lg:block;
+            }
+
+            .titleStepsResponsive {
+                @apply text-4xl text-center ml-6 text-white lg:hidden;
+            }
+
+            .subtitleText {
+                @apply text-2xl ml-6 text-white py-4 text-center lg:text-left;
+            }
+        }
+    }
+
+    .cardContainer {
+        @apply grid md:grid-cols-3 gap-3 place-items-center;
+
+        .cardSteps {
+            @apply w-5/6 h-5/6 rounded-2xl p-2 place-items-center justify-center text-center text-[#52525B] xl:text-2xl;
+
+            .imgCardSteps {
+                @apply p-4;
+            }
+
+            .contentCardSteps {
+                @apply hidden xl:block;
+            }
+        }
+    }
+}
+
+.providersClass {
+    @apply grid grid-cols-1 md:grid-cols-7 xl:pr-16;
+
+    .leftContainerText {
+        @apply col-span-1 md:col-span-3 bg-bgColor lg:pl-16 items-end;
+
+        .containerText {
+            @apply bg-bgColor text-3xl xl:text-6xl w-full py-10 px-16 lg:py-20 bottom-0 right-0 border border-t-0 border-x-0 border-b-primaryColor;
+
+            .highlightedProvidersText {
+                @apply text-secondaryColor text-4xl xl:text-6xl;
+            }
+        }
+    }
+
+    .rightContainerText {
+        @apply py-10 xl:py-20 px-10 lg:px-32 col-span-4 place-content-center border border-t-0 border-x-0 border-b-textColor;
+
+        .rightText {
+            @apply text-textColor text-base xl:text-lg;
+        }
+    }
+
+    .imgProvidersContainer {
+        @apply col-span-3;
+
+        .imgContent {
+            @apply bg-bgColor w-full content-center p-16 md:rounded-br-[100px];
+        }
+    }
+
+    .providersContainer {
+        @apply col-span-4;
+
+        .titleProvider {
+            @apply text-lg lg:text-2xl font-medium w-full py-6 lg:py-16 px-10 lg:px-32;
+        }
+
+        .providersList {
+            @apply grid grid-cols-2 gap-y-4 xl:gap-10 px-6 xl:px-32;
+
+            .provider {
+                @apply flex items-center h-6;
+
+                .providerName {
+                    @apply xl:text-xl lg:font-medium;
+                }
+            }
+        }
+    }
+}

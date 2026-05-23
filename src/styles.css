@@ -1,0 +1,23 @@
+/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./assets/fonts/Inter_24pt-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'Inter-semibold';
+    src: url('./assets/fonts/Inter_24pt-SemiBold.ttf');
+}
+
+@font-face {
+    font-family: 'Inter-bold';
+    src: url('./assets/fonts/Inter_24pt-Bold.ttf');
+}
+
+html, body {
+  font-family: 'Inter', sans-serif;
+}

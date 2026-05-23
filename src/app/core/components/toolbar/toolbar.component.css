@@ -1,0 +1,71 @@
+.toolbarMainContent {
+  @apply bg-white border border-t-0 border-x-0 border-b-textColor w-full block lg:hidden;
+
+  .topContainer {
+    @apply grid grid-cols-2;
+
+    .closeMainButton {
+      @apply p-7;
+    }
+
+    .logoMain {
+      @apply p-4 xs:px-0 xs:py-4 absolute right-4 xs:right-7 h-[75px] xs:h-auto;
+    }
+  }
+
+  .optionsMainContent {
+    @apply grid grid-flow-row my-8;
+
+    .selectedOptionMain {
+      @apply text-primaryColor text-center py-4 mx-16 border-b border-primaryColor;
+    }
+
+    .optionsMain {
+      @apply text-[#52525B] text-center py-4 mx-16 border-b border-[#52525B];
+    }
+  }
+}
+
+.toolbarContent {
+  @apply bg-white;
+
+  .containerToolbar {
+    @apply lg:p-10;
+
+    .toolbarClass {
+      @apply lg:pb-6 bg-white border border-t-0 border-x-0 border-b-textColor;
+
+      .buttonMain {
+        @apply lg:hidden;
+      }
+
+      .logoToolbar {
+        @apply hidden lg:block;
+      }
+
+      .spaceToolbar {
+        @apply flex-auto;
+      }
+
+      .selectedOption {
+        @apply text-primaryColor px-8 hidden lg:block;
+      }
+
+      .options {
+        @apply px-8 text-[#52525B] hidden lg:block;
+      }
+
+      .buttonAppointment {
+        @apply bg-primaryColor py-2 px-6 ml-8 rounded;
+
+        .buttonText {
+          @apply text-white;
+        }
+      }
+    }
+  } 
+
+  .landingContent {
+    @apply w-full;
+  }
+}

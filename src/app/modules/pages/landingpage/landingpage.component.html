@@ -1,0 +1,328 @@
+<toolbar>
+    <section>
+        <div class="firstContain">
+            <div class="principalContent">
+                <div class="textContainer">
+                    <p class="principalText">We Provide High Quality <span class="highlightedText">Dental</span> Services</p>
+                    <p class="principalResponsiveText">We Provide High Quality <span class="highlightedResponsiveText">Dental</span> Services</p>
+                    <div class="ilustrationContainer">
+                        <img [src]="imgIlustration" alt="imgIlustation">
+                    </div>
+                    <p class="subText">Appropriately embrace transparent materials via <br class="breakText"> turnkey niche markets.</p>
+                    <div class="buttonContainer">
+                        <button class="primaryButton">Get Started</button>
+                        <button class="secondaryButton">Learn More</button>
+                    </div>
+                </div>
+                <div class="ilustrationResponsiveContainer">
+                    <img [src]="imgIlustration" alt="imgIlustation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="stepsForServiceClass">
+        <div class="stepsContainer">
+            <div class="leftTextContainer">
+                <h1 class="titleSteps">How to get our service?</h1>
+                <h1 class="titleStepsResponsive">How to get our service?</h1>
+                <p class="subtitleText">Just follow these simple steps</p>
+            </div>
+            <div class="cardContainer">
+                <mat-card appearance="outlined" class="cardSteps" *ngFor="let card of cardStepsInformation">
+                    <img class="imgCardSteps" [src]="card.img" alt="iconCard">
+                    <mat-card-content class="contentCardSteps">{{ card.text }}</mat-card-content>
+                </mat-card> 
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="providersClass">
+            <div class="leftContainerText">
+                <div class="containerText">
+                    <h1>Always <span class="highlightedProvidersText">Lough</span><br> Whenever Its Possible</h1>
+                </div>
+            </div>
+            <div class="rightContainerText">
+                <P class="rightText">We also offer treatments that improve the appearance of your smile <br>
+                    giving you the confidence boost you deserve. The process or our <br>    
+                    treatment below.
+                </P>
+            </div>
+            <div class="imgProvidersContainer">
+                <div class="imgContent">
+                    <img [src]="imgProviders" alt="imgProviders">
+                </div>
+            </div>
+            <div class="providersContainer">
+                <h1 class="titleProvider">WHAT WE PROVIDE</h1>
+                <div class="providersList">
+                    <div *ngFor="let provider of providersList" class="provider">
+                        <img [src]="iconProvider" alt="iconProvider">
+                        <h1 class="providerName">{{ provider }}</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="mt-20 mx-6 md:m-20">
+            <div class="text-3xl md:text-6xl static border border-t-0 border-x-0 border-b-[#7777]">
+                <div class="relative">
+                    <h2 class="pt-32 font-semibold absolute bottom-0 right-0 mt-12 xl:hidden">KEY <span class="text-[#FFD700]">FEATURE</span></h2>
+                </div>
+                <p class="pb-4 sm:pb-10 xl:py-10">What Makes Us More</p>
+                <div class="relative">
+                    <h2 class="font-semibold absolute -left-0 -bottom-4 bg-white pr-20">Special</h2>
+                </div>
+                <div class="xl:relative">
+                    <h2 class="py-2 font-semibold absolute bottom-0 right-0 hidden xl:block ">KEY <span class="text-[#FFD700]">FEATURE</span></h2>
+                </div>
+            </div>
+
+            <div class="py-16 grid md:grid-cols-2 xl:grid-cols-3">
+                <div class="p-8 border border-t-0 border-x-0 lg:border-r md:border-l-0 border-b-[#7777]">
+                    <mat-card appearance="outlined" class="bg-[#52525B]/[.05] rounded-2xl grid justify-items-center text-center text-2xl">
+                            <img class="size-48 p-6" src="assets/img/Illustration/01.png" alt="">
+                        <mat-card-content>
+                            <p class="text-[#18181B] font-semibold">Laser Technology</p>
+                            <p class="text-base text-[#7777] p-4">Worlds most advanced Diode Laser.  <br> Your treatment experience will be <br> relaxing & smooth.</p>
+                        </mat-card-content>
+                    </mat-card> 
+                </div>  
+                <div class="p-8 border border-t-0 border-r-0 border-l-0 md:border-l xl:border-l-0 border-b-[#7777]">
+                    <mat-card appearance="outlined" class="bg-[#52525B]/[.05] rounded-2xl grid justify-items-center text-center text-2xl">
+                            <img class="size-48 p-6" src="assets/img/Illustration/02.png" alt="">
+                        <mat-card-content>
+                            <p class="text-[#18181B] font-semibold">Painless Injection</p>
+                            <p class="text-base text-[#7777] p-4">Only dental clinic in New York, USA <br> utilising Painless Injection system. You <br> will be amazed!</p>
+                        </mat-card-content>
+                    </mat-card> 
+                </div>
+                <div class="p-8 border border-t-0 border-l-0 border-r-0 md:border-r xl:border-l xl:border-r-0 border-b-[#7777]">
+                    <mat-card appearance="outlined" class="bg-[#52525B]/[.05] rounded-2xl grid justify-items-center text-center text-2xl">
+                            <img class="size-48 p-6" src="assets/img/Illustration/03.png" alt="">
+                        <mat-card-content>
+                            <p class="text-[#18181B] font-semibold">Dental  Implant</p>
+                            <p class="text-base text-[#7777] p-4">30+ years of experience in Dental Implant <br> with specialist care. You will be able to <br> chew properly again!</p>
+                        </mat-card-content>
+                    </mat-card> 
+                </div>
+                <div class="p-8 border border-t-0 xl:border-y-0 border-r-0 border-l-0 md:border-l xl:border-r xl:border-l-0 border-[#7777]">
+                    <mat-card appearance="outlined" class="bg-[#52525B]/[.05] rounded-2xl grid justify-items-center text-center text-2xl">
+                            <img class="size-48 p-6" src="assets/img/Illustration/04.png" alt="">
+                        <mat-card-content>
+                            <p class="text-[#18181B] font-semibold">3D Dental Scanner</p>
+                            <p class="text-base text-[#7777] p-4">One of the world’s most advanced 3D <br> Dental Scanner with auto scanning only <br> one in New York!</p>
+                        </mat-card-content>
+                    </mat-card> 
+                </div>  
+                <div class="p-8 border  xl:border-y-0 border-b-0 border-r-0 md:border-r border-l-0 border-[#7777]">
+                    <mat-card appearance="outlined" class="bg-[#52525B]/[.05] rounded-2xl grid justify-items-center text-center text-2xl">
+                            <img class="size-48 p-6" src="assets/img/Illustration/05.png" alt="">
+                        <mat-card-content>
+                            <p class="text-[#18181B] font-semibold">Digital Smile Design</p>
+                            <p class="text-base text-[#7777] p-4">We help to re-design your smile and <br> shape your teeth to create a customised <br> smile for your face!</p>
+                        </mat-card-content>
+                    </mat-card> 
+                </div>
+                <div class="p-8 border border-t border-b-0 md:border-y-0 border-x-0 border-[#7777]">
+                    <mat-card appearance="outlined" class="bg-[#52525B]/[.05] rounded-2xl grid justify-items-center text-center text-2xl">
+                            <img class="size-48 p-6" src="assets/img/Illustration/06.png" alt="">
+                        <mat-card-content>
+                            <p class="text-[#18181B] font-semibold">Crown and Bridge</p>
+                            <p class="text-base text-[#7777] p-4">Transform you blackish gum to pinkish <br> colour with painless, single appointment <br> Laser Gum Treatment</p>
+                        </mat-card-content>
+                    </mat-card> 
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="bg-[#516EFF]">
+            <div class="text-white text-center py-8 md:pt-16 md:pb-8">
+                <p class="text-4xl md:text-6xl md:p-8">Let Us Brighten <span class="font-semibold">Your Smile!</span></p>
+                <p class="p-4 md:p-8 text-sm md:text-xl">Helping patients achieve good dental health & beautiful smile is a privilege & responsibility. For over 30 <br>
+                    years, we proudly provided the best dental experience in New York. Our comfort-first approach is <br>
+                    designed to meet the needs of you & your entire family.</p>
+                <button class="bg-[#516EFF] border border-white py-2 md:py-6 px-8 md:px-36 rounded md:my-8">
+                    <span class="text-white md:text-2xl">Make An Appoinment</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="md:mt-56 xl:mt-48 md:mx-20 mt-32 mx-6 md:m-20">
+            <div class="text-3xl md:text-6xl static border border-t-0 border-x-0 border-b-[#7777]"> 
+                <div class="relative">
+                    <h2 class="pb-12 md:pb-24 xl:py-2 font-semibold absolute bottom-0 left-0 xl:hidden">WHO <span class="text-[#FFD700]">WE ARE</span></h2>
+                </div>
+                <div class="relative">
+                    <p class="pb-4 sm:pb-10 xl:py-10 absolute bottom-0 right-0">Our Glorious</p> 
+                </div>
+                <div class="relative">
+                    <h2 class="font-semibold absolute -right-0 -bottom-4 bg-white pl-20">History</h2>
+                </div>
+                <div class="xl:relative">
+                    <h2 class="py-2 font-semibold absolute bottom-0 left-0 hidden xl:block">WHO <span class="text-[#FFD700]">WE ARE</span></h2>
+                </div>
+            </div>
+            <div class="grid lg:grid-cols-2 lg:gap-6 2xl:pr-20 py-20 place-items-center">
+                <div class="content-center mb-12">
+                    <img src="assets/img/Image2.png" alt="">
+                </div>
+                <div class="bg-[#F8FAFC] border border-[#52525B]/[.05] py-6 md:py-12 px-4 md:px-16">
+                    <p class="text-3xl pb-4">Our history</p>
+                    <p class="text-[#777777] text-sm md:text-base md:leading-loose">Dentics is a well-known name in dental and oral care in New York. <br>
+                    The journey of this institution started in 1990 under the hands of <br>
+                    Dr. Jonathon Doe, Gold Medalist of Harvard University. Dentics <br> 
+                    dental center has been leading the way in dental treatment in <br> 
+                    USA for more than 30 years in keeping with the evolution of time <br>
+                    and the modernization of the era.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="p-6 lg:p-32 xl:p-20 bg-[#F8FAFC]">
+            <div class="text-3xl md:text-6xl static border border-t-0 border-x-0 border-b-[#7777]">
+                <div class="relative">
+                    <h2 class="py-2 font-semibold absolute bottom-0 right-0 xl:hidden">MEET OUR <span class="text-[#FFD700]">DOCTORS</span></h2>
+                </div>
+                <p class="pb-4 sm:pb-10 xl:py-10">Meet Some of Our</p>
+                <div class="relative">
+                    <h2 class="font-semibold absolute -left-0 -bottom-4 bg-[#F8FAFC] pr-20">Brains</h2>
+                </div>
+                <div class="xl:relative">
+                    <h2 class="py-2 font-semibold absolute bottom-0 right-0 hidden xl:block">MEET OUR <span class="text-[#FFD700]">DOCTORS</span></h2>
+                </div>
+            </div>
+            <div class="mt-12 md:mt-32 mb-12">
+                <carousel [doctors]="doctors" />
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="bg-[#516EFF] p-6 md:pb-10 lg:p-6 xl:p-24 grid md:place-items-center lg:grid-cols-8">
+            <div class="col-span-3 lg:px-0 pl-24 md:px-40 md:py-16 lg:py-0">
+                <img src="assets/img/user.png" alt="">
+            </div>
+            <div class="col-span-5">
+                <div class="pt-6 lg:pt-16 xl:pt-12 lg:border lg:border-b-0 lg:border-x-0 border-b-white text-white text-xl md:text-4xl xl:text-5xl">
+                    <p>What our client says about us</p>
+                </div>
+                <div class="text-md xl:text-xl text-white pt-6 xl:pt-20">
+                    <img src="assets/img/Quote1.png" alt="">
+                    <p class="pt-2 xl:pt-6 lg:leading-9">I’ve seen a lot of Dentists over my lifetime because I’ve had some serious dental <br>
+                    issues. But my highest praise goes to Dr. Jonathon Doe and his staffs . I was always <br>
+                    very anxious going to the dentist but this time at Digital Implant, my experience was <br>
+                    so painless and relaxed their was no discomfort whatsoever</p>
+                    <div class="grid justify-items-center pt-4 xl:pt-10">
+                        <img src="assets/img/Swipe circle.png" alt="">
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="mt-32 md:mt-56 mx-10 xl:mt-44 lg:mx-20">
+            <div class="text-2xl md:text-5xl lg:text-6xl static border border-t-0 border-x-0 border-b-[#7777]"> 
+                <div class="relative">
+                    <h2 class="pb-12 md:pb-24 xl:py-2 font-semibold absolute bottom-0 left-0 xl:hidden">MAKE AN <span class="text-[#FFD700]">APPOINMENT</span></h2>
+                </div>
+                <div class="relative">
+                    <p class="pb-4 sm:pb-10 xl:py-10 absolute bottom-0 right-0">Consult with our</p> 
+                </div>
+                <div class="relative">
+                    <h2 class="font-semibold absolute -right-0 -bottom-4 bg-white pl-20">Doctor</h2>
+                </div>
+                <div class="xl:relative">
+                    <h2 class="py-2 font-semibold absolute bottom-0 left-0 hidden xl:block">MAKE AN <span class="text-[#FFD700]">APPOINMENT</span></h2>
+                </div>
+            </div>
+            <div class="grid lg:grid-cols-8 place-items-center">
+                <div class="lg:col-span-3 w-64 md:w-auto p-6 content-center">
+                    <img src="assets/img/Image3.png" alt="">
+                </div>
+                <div class="lg:col-span-5 w-64 md:w-auto p-0 sm:p-5 xl:p-16">
+                    <formAppoinment [nameDoctors]="nameDoctors" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="bg-[#F8FAFC] p-6 md:p-12 lg:p-20">
+            <div class="bg-[#216583] rounded-2xl grid grid-cols-8 relative">
+                <div class="col-span-1">
+                    <img src="assets/img/Illustration1.png" alt="">
+                </div>
+                <div class="col-span-6">
+                    <p class="text-3xl lg:text-5xl text-white pt-8 xl:pt-20 text-center">Subscribe to our newsletter</p>
+                    <form [formGroup]="newslatterForm" class="md:p-4 lg:pt-10 grid md:grid-cols-3 lg:gap-6">
+                        <mat-form-field class="my-4 md:mx-4 bg-white/[0.3] rounded h-14" appearance="outline">
+                            <input matInput class="placeholder-white" type="text" placeholder="First name">
+                        </mat-form-field>
+                        <mat-form-field class="my-4 bg-white/[0.3] rounded h-14" appearance="outline">
+                            <input matInput class="placeholder-white" type="text" placeholder="Email address">
+                        </mat-form-field>
+                        <button class="my-4 bg-white rounded h-14 md:mx-4" (click)="sendNewslatter()">
+                            <span class="text-[#18181B] text-base">Subscribe Now</span>
+                        </button>
+                    </form>
+                </div>
+                <div class="col-span-1 md:absolute flex justify-end bottom-0 right-0">
+                    <img class="pt-56 md:p-0" src="assets/img/Illustration2.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="bg-[#516EFF] p-10 xl:p-20 grid md:grid-cols-2 lg:grid-cols-4 text-white">
+            <div class="sm:border sm:border-y-0 sm:border-l-0 border-r-white/[.30]">
+                <img src="assets/img/Logo2.png" alt="">
+                <p class="p-4 lg:pt-10 text-sm sm:text-base sm:leading-8">Dentics is a well-known name in <br class="hidden lg:block"> 
+                dental and oral care in New <br class="hidden lg:block"> 
+                York. The journey of this <br class="hidden lg:block"> 
+                institution started in 1990</p>
+            </div>
+            <div class="border border-y-0 border-x-0 lg:border-l-0 border-r-white/[.30] pl-4 xl:pl-20">
+                <p class="text-sm">We are welcoming you</p>
+                <p class="py-6 lg:py-8 text-2xl sm:text-4xl">Want to visit our clinic?</p>
+                <p>Saturday - Thursday</p>
+                <p>10 am - 9 pm</p>
+            </div>
+            <div class="sm:border sm:border-y-0 sm:border-l-0 lg:border-l lg:border-l-white/[.30] lg:border-r-white/[.30] pl-4 xl:pl-20">
+                <p class="pb-6 lg:pb-14 text-sm">Important link</p>
+                <div class="grid grid-cols-2 xl:gap-3">
+                    <p>facebook</p>
+                    <p>Career</p>
+                    <p>Twitter</p>
+                    <p>Support</p>
+                    <p>Instagram</p>
+                    <p>Privacy Policy</p>
+                </div>
+            </div>
+            <div class="pl-4 xl:pl-20">
+                <p class="text-sm">Say hello to us</p>
+                <p class="pt-4 lg:pt-8">hello&#64;reallygreatsite.com</p>
+                <p class="pt-6 lg:pt-12 text-sm">Address</p>
+                <p>123 Anywhere St., Any City, NY 39200</p>
+            </div>
+        </div>
+        <div class="bg-[#216583] p-5 text-white text-center">
+            <p>© 2001-2022, All Rights Reserved</p>
+        </div>
+    </section>
+</toolbar>

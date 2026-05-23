@@ -1,0 +1,36 @@
+<mat-drawer #drawer class="toolbarMainContent" mode="side">
+    <div class="topContainer">   
+        <button mat-icon-button class="closeMainButton" (click)="drawer.toggle()">
+            <mat-icon >close</mat-icon>
+        </button>
+        <img class="logoMain" [src]="logoDentics" alt="logoDentics">
+    </div>
+    <div class="optionsMainContent">
+        <span class="selectedOptionMain">Home</span>
+        <span class="optionsMain">About us</span>
+        <span class="optionsMain">Services</span> 
+        <span class="optionsMain">Register</span>
+    </div>
+</mat-drawer>
+
+<mat-drawer-container class="toolbarContent" autosize>
+    <div class="containerToolbar">
+        <mat-toolbar class="toolbarClass">
+            <button mat-icon-button class="buttonMain" (click)="drawer.toggle()">
+                <mat-icon>menu</mat-icon>
+            </button>
+            <img class="logoToolbar" [src]="logoDentics" alt="logoDentics">
+            <span class="spaceToolbar"></span>
+            <span class="selectedOption">Home</span>
+            <span class="options">Services</span> 
+            <span class="options">About us</span>
+            <span class="options">Register</span>
+            <button class="buttonAppointment">
+                <span class="buttonText">Appoinment</span>
+            </button>
+        </mat-toolbar>
+    </div>
+    <section class="landingContent">
+        <ng-content></ng-content>  
+    </section>
+</mat-drawer-container>

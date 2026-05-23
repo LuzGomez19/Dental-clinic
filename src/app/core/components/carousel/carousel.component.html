@@ -1,0 +1,21 @@
+<div class="carouselClass">
+    <button (click)="prevCard()" class="prevOptionButton">
+      <img [src]="arrowLeft" alt="arrowLeft">
+    </button>
+    <div class="carouselContain">
+      <div class="carouselBox" [style.transform]="getTransform">
+        <div  *ngFor="let card of doctors" class="carouselCard">
+          <img mat-card-image [src]="card.photo == '' ? 'assets/img/user.jpg' :  card.photo" alt="{{ card.name }}">
+          <mat-card-content>
+            <h1 class="cardName">{{ card.name }}</h1>
+            <p class="cardSpecialty">{{ card.specialty }}</p>
+            <p class="cardUniversity">{{ card.university }}</p>
+            <button class="buttonCard">Appoinment</button>
+          </mat-card-content>
+        </div> 
+      </div>
+    </div>
+    <button (click)="nextCard()" class="nextOptionButton">
+      <img [src]="arrowRight" alt="arrowRight">
+    </button>
+  </div>

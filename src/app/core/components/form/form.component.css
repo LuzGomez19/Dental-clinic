@@ -1,0 +1,83 @@
+.formClass {
+    @apply grid md:grid-cols-2 gap-x-10 xl:gap-x-28 mt-8;
+
+    .fullNameContent {
+        @apply w-full pt-2;
+
+        .errorNameText {
+            @apply text-right text-sm;
+        }
+    }
+
+    .phoneNumerContent {
+        @apply relative;
+
+        .phoneLabel {
+            @apply absolute top-0 left-0 text-base;
+        }
+
+        .phoneContain {
+            @apply pt-6 grid grid-cols-4;
+
+            .areaCodeBox {
+                @apply col-span-1 pt-2;
+            }
+
+            .phoneNumberBox {
+                @apply col-span-3 pt-2;
+
+                .errorPhoneText {
+                    @apply text-right text-sm;
+                }
+            }
+        }
+    }
+
+    .dateContent {
+        @apply sm:pt-6;
+
+        .dateBox {
+            @apply w-full pt-2;
+
+            .errorDateText {
+                @apply text-right text-sm;
+            }
+        }
+    }
+
+    .doctorNameContent {
+        @apply sm:pt-6;
+
+        .doctorNameBox {
+            @apply w-full pt-2;
+
+            .errorDoctorNameText {
+                @apply text-right text-sm;
+            }
+        }
+    }
+
+    .messageContent {
+        @apply xl:pt-6 w-full;
+
+        .messageBox {
+            @apply pt-2 w-full;
+        }
+    }
+
+    .checkboxPolicy {
+        @apply xl:pt-6;
+    }
+
+    .buttonContent {
+        @apply xl:pt-6;
+    }
+}
+
+.buttonClass {
+    @apply bg-primaryColor border border-white py-4 sm:px-36 rounded my-6 w-full disabled:bg-opacity-70;
+
+    span {
+        @apply text-white xl:text-2xl;
+    }
+}
